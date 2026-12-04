@@ -8,10 +8,10 @@ I enjoy solving **complex engineering problems through software**: designing use
 
 ### Engineering, Robotics & Hardware
 
-* **[MavlinkSharp](https://github.com/teklot/MavlinkSharp)** — MAVLink communication for modern .NET applications.
 * **[SignalFlux](https://github.com/teklot/SignalFlux)** — A .NET domain model for engineering data, signals, measurements, and systems.
-* **[SignalBench](https://github.com/teklot/SignalBench)** — A telemetry workbench for aerospace, automotive, satellite, and industrial systems.
 * **[HelixForge](https://github.com/teklot/HelixForge)** — Hardware abstraction for .NET, making real and simulated hardware interchangeable.
+* **[SignalBench](https://github.com/teklot/SignalBench)** — A telemetry workbench for aerospace, automotive, satellite, and industrial systems.
+* **[MavlinkSharp](https://github.com/teklot/MavlinkSharp)** — MAVLink communication for modern .NET applications.
 
 ### Scientific & Computational Biology
 
@@ -19,9 +19,9 @@ I enjoy solving **complex engineering problems through software**: designing use
 
 ### .NET & Application Infrastructure
 
+* **[MailForge](https://github.com/teklot/MailForge)** — A unified, provider-agnostic transactional communication ecosystem for .NET.
 * **[Crestful](https://github.com/teklot/Crestful)** — A convention-driven approach to building REST APIs with ASP.NET Core.
 * **[FluentHtml](https://github.com/teklot/FluentHtml)** — Fluent server-rendered HTML for .NET with Bootstrap and HTMX.
-* **[MailForge](https://github.com/teklot/MailForge)** — A unified, provider-agnostic transactional communication ecosystem for .NET.
 
 ## Areas of Interest
 
@@ -35,11 +35,11 @@ I enjoy solving **complex engineering problems through software**: designing use
 
 **C# · C/C++ · Python · .NET · ASP.NET Core · WPF · Blazor · HTMX**
 
-**PostgreSQL · SQL Server · SQLite · Redis · DuckDB · TimescaleDB · InfluxDB**
+**PostgreSQL · SQL Server · SQLite · Redis · DuckDB · ClickHouse · TimescaleDB · InfluxDB**
 
-**Kafka · RabbitMQ · ZeroMQ · MQTT · REST · GraphQL**
+**NATS · Kafka · RabbitMQ · ZeroMQ · MQTT · REST · GraphQL**
 
-**MAVLink · CAN · Modbus · UDP/TCP · LoRa · ARINC-429 · Serial**
+**MAVLink · CAN · Modbus · OPC UA · UDP/TCP · LoRa · ARINC-429 · Serial**
 
 **PX4 · ArduPilot · Raspberry Pi · ESP32 · FPGA · LiDAR**
 
